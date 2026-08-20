@@ -15,7 +15,7 @@
   align-items: center;
   gap: 1rem;
   padding: 1.25rem 1.5rem;
-  background: var(--color-surface);
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
@@ -71,7 +71,7 @@ a.contact__card:hover {
   height: 2.75rem;
   border-radius: 999px;
   border: 1px solid var(--color-border);
-  background: var(--color-surface);
+  background: var(--color-bg);
   color: var(--color-text-muted);
   transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
@@ -83,7 +83,7 @@ a.contact__card:hover {
 }
 
 .contact__form {
-  background: var(--color-surface);
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 2rem;

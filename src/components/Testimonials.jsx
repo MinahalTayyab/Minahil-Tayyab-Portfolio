@@ -5,7 +5,7 @@ import './Testimonials.css'
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="section section--alt">
+    <section id="testimonials" className="section">
       <div className="container">
         <SectionHeading
           center

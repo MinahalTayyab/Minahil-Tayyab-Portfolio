@@ -1,5 +1,6 @@
 .footer {
-  background: var(--color-surface);
+  /* dark closer after the Contact band */
+  background: var(--color-bg);
   border-top: 1px solid var(--color-border);
   padding: 3.5rem 0 2rem;
 }

@@ -89,6 +89,29 @@ ul {
   line-height: 1.2;
 }
 
+/* Highlighted word inside a heading title: gradient text
+   with a hand-drawn underline stroke. */
+.section-heading__highlight {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-primary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: relative;
+}
+
+.section-heading__highlight::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.18em;
+  height: 0.4em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 20' preserveAspectRatio='none'%3E%3Cpath d='M3 14 Q 30 4 60 11 T 117 7' fill='none' stroke='%232dd4bf' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  opacity: 0.45;
+}
+
 .section-heading__description {
   margin-top: 0.9rem;
   color: var(--color-text-muted);

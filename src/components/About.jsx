@@ -6,9 +6,14 @@ import './About.css'
 
 export default function About() {
   return (
-    <section id="about" className="section">
+    <section id="about" className="section section--alt">
       <div className="container">
-        <SectionHeading eyebrow="About Me" title="A WordPress developer who cares about the details" />
+        <SectionHeading
+          eyebrow="About Me"
+          title="A WordPress developer who cares about the details"
+          highlight="details"
+          description="A bit about me, my background and how I work."
+        />
 
         <div className="about__grid">
           {/* Photo (or initials placeholder until you add one) */}

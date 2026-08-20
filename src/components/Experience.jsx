@@ -5,7 +5,7 @@ import './Experience.css'
 
 export default function Experience() {
   return (
-    <section id="experience" className="section">
+    <section id="experience" className="section section--alt">
       <div className="container">
         <SectionHeading
           eyebrow="Career"

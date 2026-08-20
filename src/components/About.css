@@ -1,36 +1,52 @@
 .about__grid {
   display: grid;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: 220px 1fr;
   gap: 3.5rem;
   align-items: start;
 }
 
 .about__photo-wrap {
   justify-self: start;
+  /* take the full column width so the photo renders at its real size
+     (without this, the wrapper shrinks to fit and collapses the avatar) */
+  width: 100%;
+  max-width: 220px;
 }
 
 .about__photo {
   width: 100%;
-  max-width: 320px;
+  max-width: 220px;
   aspect-ratio: 1;
   border-radius: var(--radius);
   object-fit: cover;
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-md), 0 0 0 6px color-mix(in srgb, var(--color-primary) 14%, transparent);
 }
 
-/* Initials placeholder shown until you set about.photo */
+/* Initials placeholder shown until you set about.photo.
+   A circular monogram: gradient disc, inner ring, and the
+   initials set inside with breathing room around them. */
 .about__photo--placeholder {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--color-gradient);
+  background:
+    radial-gradient(circle at 30% 22%, color-mix(in srgb, var(--color-accent) 30%, transparent), transparent 55%),
+    var(--color-gradient);
   color: #fff;
+  border-radius: 50%;
 }
 
 .about__photo--placeholder span {
-  font-size: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 2.75rem);
+  height: calc(100% - 2.75rem);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  font-size: 3rem;
   font-weight: 800;
-  letter-spacing: -0.03em;
+  letter-spacing: 0.04em;
 }
 
 .about__content p {
@@ -97,7 +113,8 @@
 }
 
 .about__stat {
-  background: var(--color-surface);
+  /* About sits on a lighter band, so tiles use the darker page tone */
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 1.75rem 1.5rem;

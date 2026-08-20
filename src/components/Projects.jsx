@@ -6,13 +6,12 @@ import './Projects.css'
 
 export default function Projects() {
   return (
-    <section id="projects" className="section">
+    <section id="projects" className="section section--alt">
       <div className="container">
         <SectionHeading
           center
           eyebrow="Portfolio"
           title="Selected projects"
-          description="A few of the sites, stores and plugins I've built recently."
         />
 
         <div className="projects__grid">

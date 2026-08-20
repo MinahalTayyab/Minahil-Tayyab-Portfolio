@@ -32,7 +32,7 @@
 }
 
 .timeline__card {
-  background: var(--color-surface);
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 1.75rem 2rem;
@@ -109,7 +109,7 @@
 }
 
 .education-card {
-  background: var(--color-surface);
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 1.5rem;
