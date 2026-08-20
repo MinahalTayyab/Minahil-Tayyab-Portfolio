@@ -1,0 +1,73 @@
+/* Auto-fit: 3 cards across on desktop, and the cards stretch evenly
+   when there are fewer reviews (2 reviews = two half-width cards). */
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 2rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.testimonial:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.testimonial__mark {
+  font-family: Georgia, serif;
+  font-size: 3.5rem;
+  line-height: 1;
+  height: 2rem;
+  color: var(--color-primary);
+  opacity: 0.45;
+}
+
+.testimonial__quote {
+  margin-top: 0.75rem;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.testimonial__footer {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.testimonial__avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--color-gradient);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.testimonial__name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.testimonial__role {
+  font-size: 0.83rem;
+  color: var(--color-text-muted);
+}

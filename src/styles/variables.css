@@ -1,0 +1,36 @@
+/* ================================================================
+   DESIGN TOKENS — dark theme (dark-only site)
+   Tweak the whole look of the site from here. Just like a
+   WordPress theme's :root — change a value once and every
+   component updates.
+   ================================================================ */
+
+:root {
+  /* Brand colors — teal & slate */
+  --color-primary: #14b8a6; /* accents: links, eyebrows, dots */
+  --color-primary-dark: #0f766e; /* button fills and hover states */
+  --color-accent: #2dd4bf; /* small highlights: bullets, details */
+  --color-gradient: linear-gradient(135deg, #14b8a6 0%, #0f766e 60%, #134e4a 100%);
+
+  /* Surfaces & text */
+  --color-bg: #0f172a;
+  --color-surface: #1a2537;
+  --color-text: #e2e8f0;
+  --color-text-muted: #94a3b8;
+  --color-border: #2c3a52;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+  /* Layout */
+  --container: 1120px;
+  --section-padding: 5.5rem;
+  --radius: 14px;
+  --radius-sm: 8px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.45);
+}

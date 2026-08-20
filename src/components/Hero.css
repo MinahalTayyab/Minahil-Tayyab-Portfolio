@@ -1,0 +1,162 @@
+.hero {
+  padding-top: 8.5rem; /* clears the fixed navbar */
+  padding-bottom: 5.5rem;
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--color-primary) 14%, transparent), transparent 60%),
+    var(--color-bg);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.hero__greeting {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.hero__name {
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.hero__role {
+  margin-top: 0.6rem;
+  font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+  font-weight: 700;
+  color: var(--color-primary);
+  min-height: 2.2em;
+}
+
+.hero__role-word {
+  display: inline-block;
+  animation: role-in 0.5s ease;
+}
+
+@keyframes role-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero__description {
+  margin-top: 1.1rem;
+  max-width: 34rem;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+}
+
+.hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.hero__socials {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 2.25rem;
+}
+
+.hero__socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.hero__socials a:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+/* -------- Code editor card -------- */
+
+.hero__code {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #12263a; /* slightly lighter than the page, like a code editor */
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+  transform: rotate(1.5deg);
+  transition: transform 0.3s ease;
+}
+
+.hero__code:hover {
+  transform: rotate(0deg);
+}
+
+.hero__code-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.8rem 1rem;
+  background: #1a3348;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero__dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 999px;
+}
+
+.hero__dot--red {
+  background: #ff5f57;
+}
+
+.hero__dot--yellow {
+  background: #febc2e;
+}
+
+.hero__dot--green {
+  background: #28c840;
+}
+
+.hero__code-file {
+  margin-left: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #8ba3c0;
+}
+
+.hero__code-body {
+  padding: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: #d6e2f0;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .hero__code {
+    transform: none;
+  }
+}
